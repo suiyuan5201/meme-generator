@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://meme-maker-online.netlify.app/sitemap.xml
+Sitemap: https://timely-pika-6a9b88.netlify.app/sitemap.xml
